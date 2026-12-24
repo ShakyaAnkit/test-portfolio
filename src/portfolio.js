@@ -243,33 +243,50 @@ const openSource = {
 
 const bigProjects = {
   title: "Projects",
-  // subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "Selected work with verifiable links and honest scope.",
   projects: [
     {
-      image: "https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png",
-      projectName: "Localstack + Terraform AWS cloud infrastructure",
-      projectDesc: "Implemented a local AWS cloud environment using LocalStack, Docker, AWS CLI, and Terraform. The setup provisions 100 AWS instances locally, enabling cloud application development and testing without incurring AWS costs.",
+      image: require("./assets/images/autechjobs_logo.png"),
+      projectName: "AUTech Jobs (open-source contribution)",
+      projectDesc:
+        "Problem: Australian tech job listings were scattered across many boards. What I built: Python/Selenium scrapers and ETL pipelines across 10+ boards to standardize vacancy data. Stack: Python, Selenium, ETL.",
       footerLink: [
         {
-          name: "Link to Project",
-          url: "https://github.com/ShakyaAnkit/terraform-localstack-aws-dev"
+          name: "Live Site",
+          url: "https://autechjobs.com/"
         }
-        //  you can add extra buttons here.
       ]
     },
     {
-      image: "https://www.wvi.org/sites/default/files/styles/social_preview_square/public/2024-10/Sikka%20hero%20image.jpg?itok=VZhDeLzu",
-      projectName: "Sikka",
-      projectDesc: "Sikka is a blockchain-based platform that streamlines cash and voucher assistance programs. It issues secure digital tokens via SMS, redeemable at authorized merchants, ensuring transparency, traceability, and efficient last-mile aid distribution.",
+      image: "https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png",
+      projectName: "LocalStack + Terraform AWS Infrastructure",
+      projectDesc:
+        "Problem: AWS infrastructure testing can be slow and costly. What I built: Terraform configuration that provisions 100 LocalStack AWS resources locally for development and testing. Stack: Terraform, LocalStack, Docker, AWS CLI.",
       footerLink: [
         {
-          name: "Learn More",
-          url: "https://www.wvi.org/publications/brochure/nepal/sikka-cash-and-voucher-assistance"
+          name: "GitHub Repo",
+          url: "https://github.com/ShakyaAnkit/terraform-localstack-aws-dev"
+        }
+      ]
+    },
+    {
+      image: "https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png",
+      projectName: "Portfolio Website (this site)",
+      projectDesc:
+        "Problem: Present my backend and AI/LLM work clearly to hiring managers. What I built: a React portfolio with content-driven sections, deployment to GitHub Pages, and CV-aligned content updates. Stack: React, SCSS, GitHub Pages.",
+      footerLink: [
+        {
+          name: "GitHub Repo",
+          url: "https://github.com/ShakyaAnkit/test-portfolio"
+        },
+        {
+          name: "Live Site",
+          url: "https://shakyaankit.com.np/"
         }
       ]
     }
   ],
-  display: false // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section, defaults to true
 };
 
 // Achievement Section

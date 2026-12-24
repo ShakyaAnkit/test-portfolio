@@ -39,6 +39,28 @@ const Main = () => {
     }
   }, []);
 
+  useEffect(() => {
+    if (isShowingSplashAnimation) {
+      return;
+    }
+    const hash = window.location.hash;
+    if (!hash) {
+      return;
+    }
+    const id = decodeURIComponent(hash.replace("#", ""));
+    const scrollToHash = () => {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({block: "start"});
+        return true;
+      }
+      return false;
+    };
+    if (!scrollToHash()) {
+      window.setTimeout(scrollToHash, 300);
+    }
+  }, [isShowingSplashAnimation]);
+
   const changeTheme = () => {
     setIsDark(!isDark);
   };
