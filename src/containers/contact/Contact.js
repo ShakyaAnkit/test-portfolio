@@ -49,6 +49,18 @@ export default function Contact() {
               </a>
               <br />
               <br />
+              {contactInfo.location && (
+                <>
+                  <p
+                    className={
+                      isDark ? "dark-mode contact-location" : "contact-location"
+                    }
+                  >
+                    {contactInfo.location}
+                  </p>
+                  <br />
+                </>
+              )}
               <SocialMedia />
             </div>
           </div>

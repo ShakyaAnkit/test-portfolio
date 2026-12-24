@@ -23,7 +23,7 @@ const greeting = {
   username: "Ankit Shakya",
   title: "Hi, I'm Ankit",
   subTitle: emoji(
-    "Passionate Software Engineer and a lifelong learner here, turning code and designs into magic! Ready to bring my enthusiasm and skills to projects that push boundaries and create exceptional software. Let's innovate together! 🚀"
+    "Python Backend Engineer | AI/LLM Systems. 4+ years building production APIs, integrations, and AI-powered systems with FastAPI, Django, LLM/RAG workflows, and AWS deployments."
   ),
   resumeLink:
     "https://rx.cv/shakyaankitt001/ankit-shakya", // Set to empty to hide the button
@@ -49,14 +49,17 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "I specialize in crafting secure, scalable web apps and APIs using Python, JavaScript, Django and Flask.",
+  subTitle:
+    "I build Python backend services, production APIs, and AI/LLM systems with FastAPI, Django, PostgreSQL, Redis, and AWS.",
   skills: [
     emoji(
-      "Design and develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "Build Python backend services and REST APIs with FastAPI, Django, Flask, Celery, and microservices"
     ),
-    emoji("Develop restful APIs using Django and Flask"),
     emoji(
-      "Integration of third party services and application"
+      "Build LLM and RAG workflows with LangChain, OpenAI/Anthropic APIs, pgvector, and knowledge graphs"
+    ),
+    emoji(
+      "Deliver third-party API integrations, ETL pipelines, and reliable deployments on AWS with Docker and Terraform"
     )
   ],
 
@@ -65,64 +68,60 @@ https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    // {
-    //   skillName: "swift",
-    //   fontAwesomeClassname: "fab fa-swift"
-    // },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "postgresql",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "mongodb",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "python",
+      skillName: "Python",
       fontAwesomeClassname: "fab fa-python"
     },
     {
-      skillName: "docker",
+      skillName: "FastAPI",
+      fontAwesomeClassname: "fas fa-server"
+    },
+    {
+      skillName: "Django",
+      fontAwesomeClassname: "fas fa-code"
+    },
+    {
+      skillName: "Flask",
+      fontAwesomeClassname: "fas fa-project-diagram"
+    },
+    {
+      skillName: "REST APIs",
+      fontAwesomeClassname: "fas fa-plug"
+    },
+    {
+      skillName: "LangChain",
+      fontAwesomeClassname: "fas fa-link"
+    },
+    {
+      skillName: "RAG / LLMs",
+      fontAwesomeClassname: "fas fa-brain"
+    },
+    {
+      skillName: "PostgreSQL / pgvector",
+      fontAwesomeClassname: "fas fa-database"
+    },
+    {
+      skillName: "Redis",
+      fontAwesomeClassname: "fas fa-memory"
+    },
+    {
+      skillName: "Celery",
+      fontAwesomeClassname: "fas fa-tasks"
+    },
+    {
+      skillName: "AWS",
+      fontAwesomeClassname: "fab fa-aws"
+    },
+    {
+      skillName: "Docker",
       fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "Terraform",
+      fontAwesomeClassname: "fas fa-cogs"
+    },
+    {
+      skillName: "JavaScript (working exposure)",
+      fontAwesomeClassname: "fab fa-js"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -134,19 +133,19 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "University of Sunshine Coast",
+      schoolName: "University of the Sunshine Coast",
       logo: require("./assets/images/usc_logo.svg"),
-      subHeader: "Master of Information and Communication Technology",
+      subHeader: "Master of Information and Communications Technology",
       duration: "Feb 2024 - Nov 2025",
-      desc: "",
+      desc: "Completed Nov 2025; conferred 16 Apr 2026. GPA 6.38.",
       descBullets: []
     },
     {
-      schoolName: "Kurukshetra University",
+      schoolName: "Kurukshetra University (Maharishi Ved Vyas Engineering College)",
       logo: require("./assets/images/Kurukshetra_University_logo.png"),
-      subHeader: "Bachelor of Technology in Computer Science",
-      duration: "Feb 2015 - March 2019",
-      desc: "",
+      subHeader: "Bachelor of Technology in Computer Science and Engineering",
+      duration: "2015 - Dec 2019",
+      desc: "First Division.",
       descBullets: []
     }
   ]
@@ -158,16 +157,16 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Frontend/Design", //Insert stack or technology you have experience in
-      progressPercentage: "70%" //Insert relative proficiency in percentage
+      Stack: "Python Backend & APIs", //Insert stack or technology you have experience in
+      progressPercentage: "90%" //Insert relative proficiency in percentage
     },
     {
-      Stack: "Backend",
-      progressPercentage: "90%"
+      Stack: "AI/LLM Systems",
+      progressPercentage: "85%"
     },
     {
-      Stack: "Deployment",
-      progressPercentage: "60%"
+      Stack: "Cloud Delivery",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
@@ -179,56 +178,54 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Software Engineer Intern",
-      company: "Jaimee",
+      role: "Junior Software Engineer",
+      company: "Jaimee.ai (Digital J Pty Ltd)",
       companylogo: require("./assets/images/company-jaimee.jpeg"),
       companylink: "https://www.jaimee.ai",
-      date: "July 2025 – Present",
+      date: "Nov 2025 – Present",
       desc: "",
       descBullets: [
-        "Architected a RAG pipeline with PostgreSQL vector DB using LangChain, integrating OpenAI and Anthropic LLMs for context-aware AI responses.",
-        "Designed RESTful API schemas and AWS cloud infrastructure, enabling scalable microservices for production-ready applications."
+        "Built and maintained Python backend services and APIs for a production AI chatbot and mobile app, integrating LLM, RAG, and knowledge-graph workflows.",
+        "Reduced p95 memory retrieval latency from 2.56s to 1.2s and reduced isolated graph nodes from 100+ to 1-2 by improving memory context and graph association logic.",
+        "Built ETL pipelines processing 5,000+ daily images and supported AI features serving 5,000+ daily queries with AWS-backed processing and vector embeddings.",
+        "Improved production reliability through RAGAS/LangSmith evaluation, K6 load testing, Logfire observability, and Docker/Terraform deployment workflows."
+      ]
+    },
+    {
+      role: "Open Source Contributor (Volunteer)",
+      company: "AUTech Jobs",
+      companylogo: require("./assets/images/autechjobs_logo.png"),
+      companylink: "https://autechjobs.com/",
+      date: "Mar 2024 – Present",
+      desc: "",
+      descBullets: [
+        "Built Python/Selenium scrapers and ETL pipelines across 10+ Australian job boards, standardizing unstructured vacancy data for downstream use.",
+        "Reduced ingestion processing time by 60% through reusable extraction and data-normalization workflows."
       ]
     },
     {
       role: "Associate Software Engineer",
-      company: "Logpoint",
-      companylogo: require("./assets/images/logpoint.jpg"),
-      companylink: "https://www.logpoint.com/",
-      date: "Oct 2022 – Feb 2024",
+      company: "Guardsix (formerly Logpoint)",
+      companylogo: require("./assets/images/guardsix_logo.png"),
+      companylink: "https://www.guardsix.com/",
+      date: "Sep 2022 – Feb 2024",
       desc: "",
       descBullets: [
-        "Developed and maintained log-fetching plugins for Salesforce, AWS, Google Cloud, and Azure.",
-        "Refactored UniversalRestAPIFetcher, delivering three improved versions with enhanced performance.",
-        "Integrated STIX/TAXII 2.1 threat intelligence into the ThreatIntelligence application.",
-        "Migrated Logpoint services to AWS Cloud, improving scalability and deployment flexibility."
+        "Built modular log-fetching services and integrations across 11 third-party platforms, including STIX/TAXII 2.1 feeds.",
+        "Developed UniversalRestAPIFetcher, a reusable Python module for REST API extraction across 10+ sources, reducing repeated integration effort.",
+        "Implemented pub/sub and API polling with retry logic to reduce log loss; supported AWS cloud migration of microservices and data pipelines."
       ]
     },
     {
       role: "Django Developer",
-      company: "Prixa",
+      company: "Prixa Technologies",
       companylogo: require("./assets/images/prixa.jpg"),
-      companylink: "https://prixa.net/",
-      date: "Dec 2020 - Aug 2022",
+      companylink: "https://prixa.org/",
+      date: "Feb 2021 - Aug 2022",
       desc: "",
       descBullets: [
-        "Built secure REST APIs and appointment systems for hospital networks",
-        "Developed real-time monitoring and alerting tools for web platforms",
-        "Engineered high-performance news portals handling 50k+ daily users",
-        "Designed a notice system for Nepal government tenders and public information"
-      ]
-    },
-    {
-      role: "Frontend Intern",
-      company: "CartoonMango",
-      companylink: "https://www.cartoonmango.com/",
-      companylogo: require("./assets/images/cartoonmango.jpg"),
-      date: "April 2019 - Sep 2019",
-      desc: "",
-      descBullets: [
-        "Learned responsive design principles and frontend frameworks",
-        "Converted business requirements into intuitive web interfaces",
-        "Gained experience with version control and collaborative development tools",
+        "Developed Django/Flask APIs and backend systems for web products using PostgreSQL and SQLite, including debugging, testing, deployment, and data migration.",
+        "Maintained high-traffic platforms serving 50,000+ daily active users and delivered backend features for monitoring, scheduling, and client workflows."
       ]
     }
   ]
@@ -287,7 +284,7 @@ const achievementSection = {
     {
       title: "Microsoft Certified: Azure AI Fundamentals",
       subtitle:
-        "Completed Certifcation from Microsoft for Azure AI Fundamentals",
+        "Completed Certification from Microsoft for Azure AI Fundamentals",
       image: require("./assets/images/azure-ai-fundamentals.png"),
       imageAlt: "Microsoft Certified: Azure AI Fundamentals Badge",
       footerLink: [
@@ -300,7 +297,7 @@ const achievementSection = {
     {
       title: "Microsoft Certified: Azure Data Fundamentals",
       subtitle:
-        "Completed Certifcation from Microsoft for Azure Data Fundamentals",
+        "Completed Certification from Microsoft for Azure Data Fundamentals",
       image: require("./assets/images/azure-data-fundamentals-600x600.png"),
       imageAlt: "Microsoft Certified: Azure Data Fundamentals Badge",
       footerLink: [
@@ -313,7 +310,7 @@ const achievementSection = {
     {
       title: "IT Specialist - Python",
       subtitle:
-        "Completed Certifcation for IT Specialist - Python",
+        "Completed Certification for IT Specialist - Python",
       image: require("./assets/images/ITS-Badges_Python_1200px.png"),
       imageAlt: "ITS-Badge-Python",
       footerLink: [
@@ -321,41 +318,6 @@ const achievementSection = {
           name: "Certification",
           url: "https://www.credly.com/badges/0978f8d0-ad2a-4d6f-8b53-24a2daa91898/public_url"
         }
-        // {
-        //   name: "Award Letter",
-        //   url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        // },
-        // {
-        //   name: "Google Code-in Blog",
-        //   url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        // }
-      ]
-    },
-    {
-      title: "Microsoft Certified: Power Platform Fundamentals",
-      subtitle:
-        "Completed Certifcation from Microsoft for Power Platform Fundamentals",
-      image: require("./assets/images/CERT-Fundamentals-Power-Platform.png"),
-      imageAlt: "Microsoft Certified: Power Platform Fundamentals Badge",
-      footerLink: [
-        {
-          name: "Certification",
-          url: "https://www.credly.com/badges/89a9c73a-510f-48ff-93d0-e689a6c0fae8/linked_in_profile"
-        }
-      ]
-    },
-
-    {
-      title: "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
-      subtitle: "Completed Certifcation from Microsoft for Security, Compliance, and Identity Fundamentals",
-      image: require("./assets/images/security-compliance-and-identity-fundamentals-600x600.png"),
-      imageAlt: "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
-      footerLink: [
-        {name: "Certification", url: "https://www.credly.com/badges/f76c5d5b-be15-431c-b826-a18f498ccfd4/linked_in_profile"},
-        // {
-        //   name: "Final Project",
-        //   url: "https://pakistan-olx-1.firebaseapp.com/"
-        // }
       ]
     }
   ],
@@ -431,8 +393,9 @@ const contactInfo = {
   title: emoji("Contact Me"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+61 4490-94743",
-  email_address: "shakyaankitt001@gmail.com"
+  number: "+61 449 094 743",
+  email_address: "shakyaankitt001@gmail.com",
+  location: "Brisbane, QLD, Australia"
 };
 
 // Twitter Section
