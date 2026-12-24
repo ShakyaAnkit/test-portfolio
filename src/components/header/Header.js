@@ -73,7 +73,14 @@ function Header() {
           )}
           {viewResume && (
             <li>
-              <a href="#resume">Resume</a>
+              <a
+                href={greeting.resumeLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View resume (opens in new tab)"
+              >
+                Resume
+              </a>
             </li>
           )}
           <li>

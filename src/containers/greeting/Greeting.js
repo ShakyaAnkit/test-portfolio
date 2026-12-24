@@ -36,7 +36,6 @@ export default function Greeting() {
               >
                 {greeting.subTitle}
               </p>
-              <div id="resume" className="empty-div"></div>
               <SocialMedia />
               <div className="button-greeting-div">
                 <Button text="Contact me" href="#contact" />
@@ -44,6 +43,8 @@ export default function Greeting() {
                   <a
                     href={greeting.resumeLink}
                     target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View resume (opens in new tab)"
                     className="download-link-button"
                   >
                     <Button text="View resume" />
