@@ -135,7 +135,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "University of Sunshine Coast",
-      logo: require("./assets/images/usc_logo.jpg"),
+      logo: require("./assets/images/usc_logo.svg"),
       subHeader: "Master of Information and Communication Technology",
       duration: "Feb 2024 - Nov 2025",
       desc: "",
