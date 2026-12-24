@@ -134,7 +134,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "University of the Sunshine Coast",
-      logo: require("./assets/images/usc_logo.svg"),
+      logo: require("./assets/images/usc_logo.svg").default,
       subHeader: "Master of Information and Communications Technology",
       duration: "Feb 2024 - Nov 2025",
       desc: "Completed Nov 2025; conferred 16 Apr 2026. GPA 6.38.",
