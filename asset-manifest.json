@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.81031ede.css",
-    "main.js": "/static/js/main.6719d27a.js",
+    "main.js": "/static/js/main.c26ac99a.js",
     "static/css/64.bba8fa55.chunk.css": "/static/css/64.bba8fa55.chunk.css",
     "static/js/64.1a996bcc.chunk.js": "/static/js/64.1a996bcc.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/static/css/769.b3cbb36b.chunk.css",
@@ -11,7 +11,6 @@
     "static/media/prixa.jpg": "/static/media/prixa.77f756e09ff7704cbd5d.jpg",
     "static/media/manOnTable.svg": "/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
     "static/media/ITS-Badges_Python_1200px.png": "/static/media/ITS-Badges_Python_1200px.aabaf90ba473326ed608.png",
-    "static/media/usc_logo.jpg": "/static/media/usc_logo.ecaf22fb8964cba2ab0f.jpg",
     "static/media/CERT-Fundamentals-Power-Platform.png": "/static/media/CERT-Fundamentals-Power-Platform.2e03200e33206899afcf.png",
     "static/media/security-compliance-and-identity-fundamentals-600x600.png": "/static/media/security-compliance-and-identity-fundamentals-600x600.f7a894e9b2d75b580c5a.png",
     "static/media/azure-data-fundamentals-600x600.png": "/static/media/azure-data-fundamentals-600x600.2bf170778bbaf7da5655.png",
@@ -21,10 +20,11 @@
     "static/media/developerActivity.svg": "/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
     "static/media/logpoint.jpg": "/static/media/logpoint.26181cb661c60466911d.jpg",
     "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "static/media/usc_logo.svg": "/static/media/usc_logo.4ccbcc96feb49f4b1b1d3f730bd198b6.svg",
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.81031ede.css.map": "/static/css/main.81031ede.css.map",
-    "main.6719d27a.js.map": "/static/js/main.6719d27a.js.map",
+    "main.c26ac99a.js.map": "/static/js/main.c26ac99a.js.map",
     "64.bba8fa55.chunk.css.map": "/static/css/64.bba8fa55.chunk.css.map",
     "64.1a996bcc.chunk.js.map": "/static/js/64.1a996bcc.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/static/css/769.b3cbb36b.chunk.css.map",
@@ -32,6 +32,6 @@
   },
   "entrypoints": [
     "static/css/main.81031ede.css",
-    "static/js/main.6719d27a.js"
+    "static/js/main.c26ac99a.js"
   ]
 }
