@@ -180,7 +180,7 @@ const workExperiences = {
     {
       role: "Junior Software Engineer",
       company: "Jaimee.ai (Digital J Pty Ltd)",
-      companylogo: require("./assets/images/company-jaimee.jpeg"),
+      companylogo: require("./assets/images/logo-jaimee.png"),
       companylink: "https://www.jaimee.ai",
       date: "Nov 2025 – Present",
       desc: "",
@@ -195,7 +195,7 @@ const workExperiences = {
     {
       role: "Open Source Contributor (Volunteer)",
       company: "AUTech Jobs",
-      companylogo: require("./assets/images/autechjobs_logo_wide.png"),
+      companylogo: require("./assets/images/logo-autech.png"),
       companylink: "https://autechjobs.com/",
       date: "Mar 2024 – Present",
       desc: "Volunteer open-source contribution alongside full-time employment.",
@@ -209,7 +209,7 @@ const workExperiences = {
     {
       role: "Associate Software Engineer",
       company: "Guardsix (formerly Logpoint)",
-      companylogo: require("./assets/images/guardsix_logo.png"),
+      companylogo: require("./assets/images/logo-guardsix.png"),
       companylink: "https://www.guardsix.com/",
       date: "Sep 2022 – Feb 2024",
       desc: "",
@@ -223,7 +223,7 @@ const workExperiences = {
     {
       role: "Django Developer",
       company: "Prixa Technologies",
-      companylogo: require("./assets/images/prixa.jpg"),
+      companylogo: require("./assets/images/logo-prixa.png"),
       companylink: "https://prixa.net/",
       date: "Feb 2021 – Aug 2022",
       desc: "",
