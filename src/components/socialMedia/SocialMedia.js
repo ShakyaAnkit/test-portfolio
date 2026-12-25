@@ -14,8 +14,9 @@ export default function socialMedia() {
           className="icon-button github"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="GitHub"
         >
-          <i className="fab fa-github"></i>
+          <i className="fab fa-github" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -26,8 +27,9 @@ export default function socialMedia() {
           className="icon-button linkedin"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
-          <i className="fab fa-linkedin-in"></i>
+          <i className="fab fa-linkedin-in" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -36,10 +38,9 @@ export default function socialMedia() {
         <a
           href={`mailto:${socialMediaLinks.gmail}`}
           className="icon-button google"
-          target="_blank"
-          rel="noopener noreferrer"
+          aria-label="Email"
         >
-          <i className="fas fa-envelope"></i>
+          <i className="fas fa-envelope" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -50,8 +51,9 @@ export default function socialMedia() {
           className="icon-button gitlab"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="GitLab"
         >
-          <i className="fab fa-gitlab"></i>
+          <i className="fab fa-gitlab" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -62,8 +64,9 @@ export default function socialMedia() {
           className="icon-button facebook"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Facebook"
         >
-          <i className="fab fa-facebook-f"></i>
+          <i className="fab fa-facebook-f" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -74,8 +77,9 @@ export default function socialMedia() {
           className="icon-button instagram"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Instagram"
         >
-          <i className="fab fa-instagram"></i>
+          <i className="fab fa-instagram" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -86,8 +90,9 @@ export default function socialMedia() {
           className="icon-button twitter"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Twitter"
         >
-          <i className="fab fa-twitter"></i>
+          <i className="fab fa-twitter" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -98,8 +103,9 @@ export default function socialMedia() {
           className="icon-button medium"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Medium"
         >
-          <i className="fab fa-medium"></i>
+          <i className="fab fa-medium" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -110,8 +116,9 @@ export default function socialMedia() {
           className="icon-button stack-overflow"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Stack Overflow"
         >
-          <i className="fab fa-stack-overflow"></i>
+          <i className="fab fa-stack-overflow" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
@@ -122,8 +129,9 @@ export default function socialMedia() {
           className="icon-button kaggle"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="Kaggle"
         >
-          <i className="fab fa-kaggle"></i>
+          <i className="fab fa-kaggle" aria-hidden="true"></i>
           <span></span>
         </a>
       ) : null}
