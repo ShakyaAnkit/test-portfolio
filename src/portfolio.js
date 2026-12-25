@@ -221,7 +221,7 @@ const workExperiences = {
       company: "Prixa Technologies",
       companylogo: require("./assets/images/prixa.jpg"),
       companylink: "https://prixa.net/",
-      date: "Feb 2021 - Aug 2022",
+      date: "Feb 2021 – Aug 2022",
       desc: "",
       descBullets: [
         "Developed Django/Flask APIs and backend systems for web products using PostgreSQL and SQLite, including debugging, testing, deployment, and data migration.",

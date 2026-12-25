@@ -78,6 +78,11 @@
   transition: max-height 0.2s ease-out;
 }
 
+.header .menu.menu-open {
+  max-height: 700px;
+  visibility: visible;
+}
+
 /* menu icon */
 
 .header .menu-btn .navicon {
@@ -152,10 +157,6 @@
 .theme-toggle:focus-visible {
   outline: 2px solid $buttonColor;
   outline-offset: 2px;
-}
-
-.header .menu.menu-open {
-  max-height: 700px;
 }
 
 .header .menu-btn[aria-expanded="true"] .navicon {

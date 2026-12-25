@@ -47,6 +47,15 @@ $lightBoxShadowDarker: rgba(0, 0, 0, 0.3);
 $darkBoxShadow: #d9dbdf;
 $darkBoxShadow2: #ffffff;
 
+// card tokens
+$cardRadius: 10px;
+$cardPadding: 1.5rem;
+$cardBorder: 1px solid rgba(211, 211, 211, 0.397);
+$cardShadowLight: $lightBoxShadowDark 0px 10px 30px -15px;
+$cardShadowLightHover: $lightBoxShadowDark 0px 20px 30px -10px;
+$cardShadowDark: 0px 10px 30px -15px rgba(0, 0, 0, 0.45);
+$cardShadowDarkHover: 0px 20px 30px -10px rgba(0, 0, 0, 0.6);
+
 // linear gradients
 $experienceCardBlurredDivLG: linear-gradient(
   rgba(0, 0, 0, 0.4),

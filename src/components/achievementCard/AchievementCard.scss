@@ -19,10 +19,10 @@
 }
 .certificate-card {
   background-color: $lightBackground2;
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  padding: 1.5rem;
-  border-radius: 10px;
-  border: 1px solid $lightBorder1;
+  box-shadow: $cardShadowLight;
+  padding: $cardPadding;
+  border-radius: $cardRadius;
+  border: $cardBorder;
   -webkit-transition: all 0.3s ease;
   -o-transition: all 0.3s ease;
   transition: all 0.3s ease;
@@ -31,10 +31,14 @@
   text-align: center;
 }
 .certificate-card:hover {
-  box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
+  box-shadow: $cardShadowLightHover;
+}
+.dark-mode.certificate-card {
+  box-shadow: $cardShadowDark;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 .dark-mode.certificate-card:hover {
-  box-shadow: $achievementCertificateCardHoverDark 0px 20px 30px -10px;
+  box-shadow: $cardShadowDarkHover;
 }
 .certificate-image-div {
   position: relative;

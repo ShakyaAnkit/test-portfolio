@@ -3,21 +3,25 @@
 .experience-card {
   position: relative;
   background-color: $lightBackground2;
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  border-radius: 10px;
-  border: 1px solid $lightBorder1;
+  box-shadow: $cardShadowLight;
+  border-radius: $cardRadius;
+  border: $cardBorder;
 }
 
 .experience-card-dark {
   position: relative;
   background-color: $darkBackground;
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  border-radius: 10px;
-  border: 1px solid $lightBorder1;
+  box-shadow: $cardShadowDark;
+  border-radius: $cardRadius;
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .experience-card:hover {
-  box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
+  box-shadow: $cardShadowLightHover;
+}
+
+.experience-card-dark:hover {
+  box-shadow: $cardShadowDarkHover;
 }
 
 .experience-banner {
