@@ -14,7 +14,7 @@ export default function WorkExperience() {
           <div className="experience-container" id="workExperience">
             <div>
               <h2 className="experience-heading">Experiences</h2>
-              <div className="experience-cards-div">
+              <div className="experience-list">
                 {workExperiences.experience.map((card, i) => {
                   return (
                     <ExperienceCard
