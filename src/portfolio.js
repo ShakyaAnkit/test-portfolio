@@ -23,7 +23,7 @@ const greeting = {
   username: "Ankit Shakya",
   title: "Hi, I'm Ankit",
   subTitle: emoji(
-    "Python Backend Engineer | AI/LLM Systems. 4+ years building production APIs, integrations, and AI-powered systems with FastAPI, Django, LLM/RAG workflows, and AWS deployments."
+    "Python Backend Engineer | AI/LLM Systems. 3+ years building backend and AI/LLM systems with FastAPI, Django, PostgreSQL, and AWS."
   ),
   resumeLink:
     "https://rx.cv/shakyaankitt001/ankit-shakya", // Set to empty to hide the button
@@ -197,7 +197,7 @@ const workExperiences = {
       companylogo: require("./assets/images/autechjobs_logo.png"),
       companylink: "https://autechjobs.com/",
       date: "Mar 2024 – Present",
-      desc: "",
+      desc: "Volunteer open-source contribution alongside full-time employment.",
       descBullets: [
         "Built Python/Selenium scrapers and ETL pipelines across 10+ Australian job boards, standardizing unstructured vacancy data for downstream use.",
         "Reduced ingestion processing time by 60% through reusable extraction and data-normalization workflows."
@@ -247,9 +247,9 @@ const bigProjects = {
   projects: [
     {
       image: require("./assets/images/autechjobs_logo.png"),
-      projectName: "AUTech Jobs (open-source contribution)",
+      projectName: "AUTech Jobs — Open Source Contributor (Volunteer)",
       projectDesc:
-        "Problem: Australian tech job listings were scattered across many boards. What I built: Python/Selenium scrapers and ETL pipelines across 10+ boards to standardize vacancy data. Stack: Python, Selenium, ETL.",
+        "Volunteer open-source work alongside full-time employment. Problem: Australian tech job listings were scattered across many boards. What I built: Python/Selenium scrapers and ETL pipelines across 10+ boards to standardize vacancy data. Stack: Python, Selenium, ETL.",
       footerLink: [
         {
           name: "Live Site",
@@ -258,7 +258,7 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png",
+      image: require("./assets/images/project-localstack.svg").default,
       projectName: "LocalStack + Terraform AWS Infrastructure",
       projectDesc:
         "Problem: AWS infrastructure testing can be slow and costly. What I built: Terraform configuration that provisions 100 LocalStack AWS resources locally for development and testing. Stack: Terraform, LocalStack, Docker, AWS CLI.",
@@ -270,7 +270,7 @@ const bigProjects = {
       ]
     },
     {
-      image: "https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png",
+      image: require("./assets/images/project-portfolio.svg").default,
       projectName: "Portfolio Website (this site)",
       projectDesc:
         "Problem: Present my backend and AI/LLM work clearly to hiring managers. What I built: a React portfolio with content-driven sections, deployment to GitHub Pages, and CV-aligned content updates. Stack: React, SCSS, GitHub Pages.",

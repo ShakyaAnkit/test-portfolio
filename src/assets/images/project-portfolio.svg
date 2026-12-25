@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Portfolio website preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect x="0" y="0" width="10" height="360" fill="#6c63ff"/>
+  <text x="40" y="58" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#f8fafc">Portfolio Website</text>
+  <rect x="40" y="85" width="520" height="220" rx="12" fill="#111c34" stroke="#334155" stroke-width="2"/>
+  <rect x="40" y="85" width="520" height="34" rx="12" fill="#1e293b"/>
+  <circle cx="64" cy="102" r="5" fill="#f87171"/>
+  <circle cx="82" cy="102" r="5" fill="#fbbf24"/>
+  <circle cx="100" cy="102" r="5" fill="#4ade80"/>
+  <text x="130" y="107" font-family="Courier New, monospace" font-size="13" fill="#94a3b8">shakyaankit.com.np</text>
+  <rect x="70" y="145" width="46" height="46" rx="10" fill="#6c63ff"/>
+  <text x="93" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ffffff">AS</text>
+  <text x="132" y="177" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#f8fafc">Ankit Shakya</text>
+  <text x="72" y="220" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#c7d2fe">Python Backend Engineer | AI/LLM Systems</text>
+  <rect x="72" y="244" width="140" height="34" rx="6" fill="#6c63ff"/>
+  <text x="142" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Explore Work</text>
+  <text x="40" y="335" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">React · SCSS · GitHub Pages</text>
+</svg>

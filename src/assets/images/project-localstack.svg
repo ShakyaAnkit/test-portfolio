@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="LocalStack and Terraform architecture diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect x="0" y="0" width="10" height="360" fill="#7c3aed"/>
+  <text x="40" y="62" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">LocalStack + Terraform</text>
+  <text x="40" y="94" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94a3b8">Local AWS infrastructure for development and testing</text>
+  <rect x="40" y="135" width="150" height="90" rx="12" fill="#312e81" stroke="#818cf8" stroke-width="2"/>
+  <text x="115" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#e0e7ff">Terraform</text>
+  <text x="115" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c7d2fe">infrastructure as code</text>
+  <path d="M198 180 H230" stroke="#a78bfa" stroke-width="3"/>
+  <path d="M222 172 L232 180 L222 188" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="238" y="135" width="150" height="90" rx="12" fill="#1e1b4b" stroke="#7c3aed" stroke-width="2"/>
+  <text x="313" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ede9fe">LocalStack</text>
+  <text x="313" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ddd6fe">Docker container</text>
+  <path d="M396 180 H428" stroke="#a78bfa" stroke-width="3"/>
+  <path d="M420 172 L430 180 L420 188" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <rect x="436" y="135" width="124" height="90" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="498" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#e0f2fe">100</text>
+  <text x="498" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#bae6fd">AWS resources</text>
+  <text x="40" y="295" font-family="Courier New, monospace" font-size="15" fill="#cbd5e1">$ terraform apply  →  local AWS endpoints</text>
+  <text x="40" y="325" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94a3b8">Terraform · LocalStack · Docker · AWS CLI</text>
+</svg>
