@@ -5,3 +5,30 @@
   color: white;
   transition: "0.1s";
 }
+
+#main-content [id] {
+  scroll-margin-top: 90px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  padding: 0.75rem 1rem;
+  background: $lightBackground1;
+  color: $textColor;
+  border: 2px solid $buttonColor;
+  border-radius: 4px;
+}

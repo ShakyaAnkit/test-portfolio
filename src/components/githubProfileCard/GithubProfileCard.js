@@ -13,8 +13,8 @@ export default function GithubProfileCard({prof}) {
   }
   return (
     <Fade bottom duration={1000} distance="20px">
-      <div className="main" id="contact">
-        <h1 className="prof-title">Reach Out to me!</h1>
+      <div className="main">
+        <h2 className="prof-title">Reach Out to me</h2>
         <div className="row">
           <div className="main-content-profile">
             <div className="blog-header">

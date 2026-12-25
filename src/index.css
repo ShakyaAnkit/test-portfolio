@@ -26,6 +26,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+a:focus-visible,
+button:focus-visible,
+[role="switch"]:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #55198b;
+  outline-offset: 2px;
+}
 /* Media Query */
 @media (max-width: 1380px) {
   html,

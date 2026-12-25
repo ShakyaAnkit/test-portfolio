@@ -73,21 +73,14 @@
 .header .menu {
   clear: both;
   max-height: 0;
+  overflow: hidden;
+  visibility: hidden;
   transition: max-height 0.2s ease-out;
 }
 
 /* menu icon */
 
-.header .menu-icon {
-  cursor: pointer;
-  display: inline-block;
-  float: right;
-  padding: 28px 20px;
-  position: relative;
-  user-select: none;
-}
-
-.header .menu-icon .navicon {
+.header .menu-btn .navicon {
   background: $iconBackground;
   display: block;
   height: 2px;
@@ -96,12 +89,12 @@
   width: 18px;
 }
 
-.header .menu-icon .navicon-dark {
+.header .menu-btn .navicon-dark {
   background: $textColorDark;
 }
 
-.header .menu-icon .navicon:before,
-.header .menu-icon .navicon:after {
+.header .menu-btn .navicon:before,
+.header .menu-btn .navicon:after {
   background: $iconBackground;
   content: "";
   display: block;
@@ -111,8 +104,8 @@
   width: 100%;
 }
 
-.header .menu-icon .navicon-dark:before,
-.header .menu-icon .navicon-dark:after {
+.header .menu-btn .navicon-dark:before,
+.header .menu-btn .navicon-dark:after {
   background: $textColorDark !important;
   content: "";
   display: block;
@@ -122,39 +115,68 @@
   width: 100%;
 }
 
-.header .menu-icon .navicon:before {
+.header .menu-btn .navicon:before {
   top: 5px;
 }
 
-.header .menu-icon .navicon:after {
+.header .menu-btn .navicon:after {
   top: -5px;
 }
 
 /* menu btn */
 
 .header .menu-btn {
-  display: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: inline-block;
+  padding: 28px 20px;
+  position: relative;
+  user-select: none;
 }
 
-.header .menu-btn:checked ~ .menu {
-  max-height: 486px;
+.header-actions {
+  display: flex;
+  align-items: center;
+  float: right;
+  gap: 0.25rem;
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon {
+.header-theme-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.header .menu-btn:focus-visible,
+.header a:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 2px solid $buttonColor;
+  outline-offset: 2px;
+}
+
+.header .menu.menu-open {
+  max-height: 700px;
+}
+
+.header .menu-btn[aria-expanded="true"] .navicon {
   background: transparent !important;
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon:before {
+.header .menu-btn[aria-expanded="true"] .navicon:before {
   transform: rotate(-45deg);
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon:after {
+.header .menu-btn[aria-expanded="true"] .navicon:after {
   transform: rotate(45deg);
 }
 
-.header .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:before,
-.header .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:after {
+.header .menu-btn[aria-expanded="true"] .navicon:before,
+.header .menu-btn[aria-expanded="true"] .navicon:after {
   top: 0;
+}
+
+.header .menu-toggle-item {
+  padding: 10px 20px;
 }
 
 /* 48em = 768px */
@@ -170,9 +192,15 @@
   }
   .header .menu {
     max-height: none;
+    overflow: visible;
+    visibility: visible;
   }
-  .header .menu-icon {
+  .header .menu-btn {
     display: none;
+  }
+  .header-actions {
+    order: 3;
+    float: none;
   }
 }
 @media (max-width: 960px) and (min-width: 768px) {

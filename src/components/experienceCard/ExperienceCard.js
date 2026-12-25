@@ -43,9 +43,16 @@ export default function ExperienceCard({ cardInfo, isDark }) {
         <div style={{ background: rgb(colorArrays) }} className="experience-banner">
           <div className="experience-blurred_div"></div>
           <div className="experience-div-company">
-            <h5 className="experience-text-company">{cardInfo.company}</h5>
+            <a
+              href={cardInfo.companylink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="experience-company-name-link"
+            >
+              <p className="experience-text-company">{cardInfo.company}</p>
+            </a>
           </div>
-          <a href={cardInfo.companylink} target="_blank" rel="noreferrer" className="experience-company-link" onClick={e => e.stopPropagation()}>
+          <a href={cardInfo.companylink} target="_blank" rel="noopener noreferrer" className="experience-company-link" aria-label={`${cardInfo.company} website`} onClick={e => e.stopPropagation()}>
             <img
               crossOrigin={"anonymous"}
               ref={imgRef}
@@ -57,12 +64,12 @@ export default function ExperienceCard({ cardInfo, isDark }) {
           </a>
         </div>
         <div className="experience-text-details">
-          <h5 className={isDark ? "experience-text-role dark-mode-text" : "experience-text-role"}>
+          <h3 className={isDark ? "experience-text-role dark-mode-text" : "experience-text-role"}>
             {cardInfo.role}
-          </h5>
-          <h5 className={isDark ? "experience-text-date dark-mode-text" : "experience-text-date"}>
+          </h3>
+          <p className={isDark ? "experience-text-date dark-mode-text" : "experience-text-date"}>
             {cardInfo.date}
-          </h5>
+          </p>
         </div>
         {showModal && (
   <div className="experience-modal-pop" 
