@@ -27,7 +27,8 @@ export default function WorkExperience() {
                         companylogo: card.companylogo,
                         companylink: card.companylink,
                         role: card.role,
-                        descBullets: card.descBullets
+                        descBullets: card.descBullets,
+                        techTags: card.techTags
                       }}
                     />
                   );

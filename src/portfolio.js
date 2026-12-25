@@ -189,19 +189,22 @@ const workExperiences = {
         "Reduced p95 memory retrieval latency from 2.56s to 1.2s and reduced isolated graph nodes from 100+ to 1-2 by improving memory context and graph association logic.",
         "Built ETL pipelines processing 5,000+ daily images and supported AI features serving 5,000+ daily queries with AWS-backed processing and vector embeddings.",
         "Improved production reliability through RAGAS/LangSmith evaluation, K6 load testing, Logfire observability, and Docker/Terraform deployment workflows."
-      ]
+      ],
+      techTags: ["Python", "LLM/RAG", "Knowledge Graphs", "AWS", "Docker/Terraform"]
     },
     {
       role: "Open Source Contributor (Volunteer)",
       company: "AUTech Jobs",
-      companylogo: require("./assets/images/autechjobs_logo.png"),
+      companylogo: require("./assets/images/autechjobs_logo_wide.png"),
       companylink: "https://autechjobs.com/",
       date: "Mar 2024 – Present",
       desc: "Volunteer open-source contribution alongside full-time employment.",
       descBullets: [
-        "Built Python/Selenium scrapers and ETL pipelines across 10+ Australian job boards, standardizing unstructured vacancy data for downstream use.",
+        "Built Python/Selenium scrapers across 10+ Australian job boards to collect unstructured vacancy data.",
+        "Built ETL pipelines that standardize vacancy data for downstream use.",
         "Reduced ingestion processing time by 60% through reusable extraction and data-normalization workflows."
-      ]
+      ],
+      techTags: ["Python", "Selenium", "ETL"]
     },
     {
       role: "Associate Software Engineer",
@@ -214,7 +217,8 @@ const workExperiences = {
         "Built modular log-fetching services and integrations across 11 third-party platforms, including STIX/TAXII 2.1 feeds.",
         "Developed UniversalRestAPIFetcher, a reusable Python module for REST API extraction across 10+ sources, reducing repeated integration effort.",
         "Implemented pub/sub and API polling with retry logic to reduce log loss; supported AWS cloud migration of microservices and data pipelines."
-      ]
+      ],
+      techTags: ["Python", "STIX/TAXII 2.1", "AWS", "Pub/Sub"]
     },
     {
       role: "Django Developer",
@@ -224,9 +228,11 @@ const workExperiences = {
       date: "Feb 2021 – Aug 2022",
       desc: "",
       descBullets: [
-        "Developed Django/Flask APIs and backend systems for web products using PostgreSQL and SQLite, including debugging, testing, deployment, and data migration.",
-        "Maintained high-traffic platforms serving 50,000+ daily active users and delivered backend features for monitoring, scheduling, and client workflows."
-      ]
+        "Developed Django/Flask APIs and backend systems for web products using PostgreSQL and SQLite.",
+        "Handled debugging, testing, deployment, and data migration for production releases.",
+        "Maintained platforms serving 50,000+ daily active users and delivered monitoring, scheduling, and client workflow features."
+      ],
+      techTags: ["Django", "Flask", "PostgreSQL", "SQLite"]
     }
   ]
 };
