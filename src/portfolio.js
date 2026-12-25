@@ -34,7 +34,7 @@ const greeting = {
 
 const socialMediaLinks = {
   github: "https://github.com/ShakyaAnkit",
-  linkedin: "https://www.linkedin.com/in/ankit-shakya-9b30a919b/",
+  linkedin: "https://au.linkedin.com/in/ankit-shakya-9b30a919b/",
   gmail: "shakyaankitt001@gmail.com",
   // gitlab: "https://gitlab.com/saadpasta",
   // facebook: "https://www.facebook.com/saad.pasta7",
