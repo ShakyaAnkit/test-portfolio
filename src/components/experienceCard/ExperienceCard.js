@@ -15,7 +15,10 @@ export default function ExperienceCard({cardInfo, isDark}) {
           >
             <span className="experience-company">{cardInfo.company}</span>
           </a>
-          <p className="experience-dates">{cardInfo.date}</p>
+          <p className="experience-dates">
+            {cardInfo.date}
+            {cardInfo.location ? ` · ${cardInfo.location}` : ""}
+          </p>
           {cardInfo.desc ? (
             <p className="experience-note">{cardInfo.desc}</p>
           ) : null}

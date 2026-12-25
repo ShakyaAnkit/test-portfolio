@@ -183,6 +183,7 @@ const workExperiences = {
       companylogo: require("./assets/images/logo-jaimee.png"),
       companylink: "https://www.jaimee.ai",
       date: "Nov 2025 – Present",
+      location: "Remote (Brisbane, QLD)",
       desc: "",
       descBullets: [
         "Built and maintained Python backend services and APIs for a production AI chatbot and mobile app, integrating LLM, RAG, and knowledge-graph workflows.",
@@ -198,6 +199,7 @@ const workExperiences = {
       companylogo: require("./assets/images/logo-autech.png"),
       companylink: "https://autechjobs.com/",
       date: "Mar 2024 – Present",
+      location: "Sydney, NSW",
       desc: "Volunteer open-source contribution alongside full-time employment.",
       descBullets: [
         "Built Python/Selenium scrapers across 10+ Australian job boards to collect unstructured vacancy data.",
@@ -212,6 +214,7 @@ const workExperiences = {
       companylogo: require("./assets/images/logo-guardsix.png"),
       companylink: "https://www.guardsix.com/",
       date: "Sep 2022 – Feb 2024",
+      location: "Lalitpur, Nepal",
       desc: "",
       descBullets: [
         "Built modular log-fetching services and integrations across 11 third-party platforms, including STIX/TAXII 2.1 feeds.",
@@ -226,6 +229,7 @@ const workExperiences = {
       companylogo: require("./assets/images/logo-prixa.png"),
       companylink: "https://prixa.net/",
       date: "Feb 2021 – Aug 2022",
+      location: "Lalitpur, Nepal",
       desc: "",
       descBullets: [
         "Developed Django/Flask APIs and backend systems for web products using PostgreSQL and SQLite.",
